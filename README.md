@@ -6,6 +6,22 @@ Claude에게 행사 내용을 알려 주면 봉화군 마크가 들어간 A4 포
 
 군 마크, 슬로건, 캐릭터(솔봉이, 솔향이, 봉숭이)는 원본 그림을 그대로 씁니다. 날짜와 전화번호도 알려 준 그대로 들어갑니다.
 
+## 들어 있는 그림
+
+Claude가 행사 주제를 보고 알아서 고릅니다. 원하는 캐릭터가 있으면 "봉숭이로 해 줘"처럼 말하면 됩니다.
+
+| 그림 | 이름 | 이럴 때 씁니다 |
+|---|---|---|
+| <img src="skills/bonghwagun-poster/assets/characters/solbong.svg" height="70"> | 솔봉이 (송이버섯) | 송이, 농산물, 축제, 친근한 안내 |
+| <img src="skills/bonghwagun-poster/assets/characters/solhyang.svg" height="70"> | 솔향이 (소나무) | 소나무, 관광, 축제, 친근한 안내 |
+| <img src="skills/bonghwagun-poster/assets/characters/solbong-solhyang.svg" height="70"> | 솔봉이와 솔향이 | 봉화군 대표 캐릭터가 필요할 때 |
+| <img src="skills/bonghwagun-poster/assets/characters/bongsungi-apple-bag.svg" height="70"> | 봉숭이 (사과 가방) | 농산물 홍보 |
+| <img src="skills/bonghwagun-poster/assets/characters/bongsungi-apple-hug.svg" height="70"> | 봉숭이 (사과 안기) | 사과 수확, 판매, 축제 |
+| <img src="skills/bonghwagun-poster/assets/characters/bongsungi-id-card.svg" height="70"> | 봉숭이 (공무원증) | 군청 행정, 민원 안내 |
+| <img src="skills/bonghwagun-poster/assets/common/mark-horizontal.svg" height="40"> | 군 마크 | 모든 포스터 아래쪽에 들어갑니다 |
+| <img src="skills/bonghwagun-poster/assets/common/slogan-1line.svg" height="24"> | 군 슬로건 | 포스터 분위기에 따라 넣거나 뺍니다 |
+| <img src="skills/bonghwagun-poster/assets/common/brand-forest-city.svg" height="50"> | 숲속도시 봉화 | 관광, 산림, 자연 홍보 |
+
 ## 설치하기
 
 설치는 처음 한 번만 하면 됩니다. Claude 앱이나 [claude.ai](https://claude.ai)에 로그인한 뒤 따라 하세요. 그림의 빨간 네모를 누르고, 숫자가 있으면 숫자 순서대로 누릅니다.
